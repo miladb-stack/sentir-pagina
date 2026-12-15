@@ -14,7 +14,7 @@ caracteres. Para `/talleres/` la copia conserva la que ya tenía; el texto de la
 |---|---|---|
 | `/terapias/` | 143 | Psicoterapia individual, manejo de ansiedad, depresión, ataques de pánico, evaluaciones psicológicas y consejería para padres en Sentir, Surco. |
 | `/talleres/` | 151 | Talleres grupales para conversar sobre temas personales, con personas que no conoces o con grupos de interés, en Sentir Consultorio Psicológico, Surco. |
-| `/talleresdeveranoparaadolescentes/` | 142 | Taller de Habilidades Sociales para adolescentes de 12 a 16 años en Los Álamos de Monterrico, Surco: 6 sesiones en enero de 2027, martes y jueves. |
+| `/talleresdeveranoparaadolescentes/` | 147 | Verano 2027 en Surco: talleres de Habilidades Sociales (mar y jue) y Orientación Vocacional (mié y vie) para adolescentes de 12 a 16 años. 6 sesiones. |
 | `/nosotros/` | 149 | Conoce al equipo de Sentir: psicólogos clínicos y psicoterapeutas psicoanalíticos colegiados, graduados del CPPL, en Los Álamos de Monterrico, Surco. |
 | `/contacto/` | 145 | Contacta a Sentir Consultorio Psicológico en Los Álamos de Monterrico, Surco. Escríbenos por el formulario o por WhatsApp para coordinar tu cita. |
 | `/blog/` | 92 | Artículos de Sentir Consultorio Psicológico sobre terapia psicológica, ansiedad y depresión. |
@@ -102,7 +102,7 @@ Cambios de contenido que conviene revisar:
 - "Pía Zapata": se unificó la grafía con tilde (taller de verano, Nosotros y portada), como figura en la ficha del chatbot.
 
 - Hay **dos números de WhatsApp**: +51 957 100 237 (botón "Agenda tu cita") y +51 936 017 724 (pie y FAQ de las páginas de servicio). Decidir cuál es el oficial.
-- Taller de verano 2027 (Habilidades Sociales): único taller de este verano; 6 sesiones, 12 a 28 de enero de 2027, S/ 490. La página incluye datos estructurados `Event`. Pendiente confirmar cupos por turno y que sea presencial en Surco; después de enero hay que retirar o actualizar la página.
+- Talleres de verano 2027: Habilidades Sociales (martes y jueves, 12 a 28 de enero, S/ 490) y Orientación Vocacional (miércoles y viernes, 13 a 29 de enero, precio por confirmar); 6 sesiones cada uno, 12 a 16 años. La página incluye datos estructurados `Event`. Pendiente confirmar precio de Orientación Vocacional, cupos por turno y proceso de inscripción; después de enero hay que retirar o actualizar la página.
 - El pie dice "Copyright © 2021" y los 4 artículos del blog son de 2021.
 - **Medición (Google Ads / GA4):** las 21 páginas nuevas cargan solo el contenedor de Tag Manager `GTM-T3HGC3J` (el que tiene las conversiones de Google Ads y el Google tag de GA4 `G-4GBJHFHQTM`). No se agregó `AW-816825686` ni `gtag` aparte, para no contar doble. `GTM-MMN2J24H` está vacío y no se usa. `clasica/` conserva además el Facebook Pixel y Universal Analytics (ya sin uso).
 - **Conversión "Whatsapp" de Google Ads:** en `GTM-T3HGC3J` se dispara con el evento `JoinChat` o con enlaces de texto "Citas Por WhatsApp" (sitio anterior). Los botones nuevos tienen otro texto, así que `assets/moderno.js` envía `JoinChat` al `dataLayer` en cada clic a WhatsApp. Más limpio a futuro: en GTM cambiar el disparador a "clic en URL que contiene `api.whatsapp`" y quitar ese bloque del JS.
